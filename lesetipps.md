@@ -8,5 +8,5 @@
 
 \- https://www.dbe.academy
 
-\- https://docs.github.com/de/diese-seite-fehlt
+\- https://docs.github.com/de/actions
 
